@@ -98,8 +98,8 @@ export default function Footer({ settings }) {
 
               <div className="flex items-center gap-6 pt-4">
                 <div className="text-center">
-                  <div className="text-2xl font-bold">95%</div>
-                  <div className="text-xs text-gray-400">Success Rate</div>
+                  <div className="text-2xl font-bold">98%</div>
+                  <div className="text-xs text-gray-400">Japan visa approval, April 2026 intake</div>
                 </div>
                 <div className="h-8 w-px bg-gray-700" />
                 <div className="text-center">

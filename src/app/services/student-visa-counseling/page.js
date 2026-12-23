@@ -65,7 +65,7 @@ export default function StudentVisaLifecycle() {
   ];
 
   const stats = [
-    { value: "98%", label: "Visa Success Rate" },
+    { value: "98%", label: "Japan visa approval, April 2026 intake (44 of 45)" },
     { value: "100+", label: "Universities Partners" },
     { value: "24/7", label: "Support Available" },
     { value: "11+", label: "Countries Covered" }
@@ -91,6 +91,11 @@ export default function StudentVisaLifecycle() {
           {/* Stats Section */}
           <div className="px-4">
             <StatsSection stats={stats} />
+            <p className="max-w-3xl mx-auto mt-6 text-center text-sm text-gray-600">
+              44 of 45 Suyan students who applied for a Japan student visa for
+              the April 2026 intake were granted one. One application was
+              refused. Past results do not guarantee future approval.
+            </p>
           </div>
         </div>
       </section>
