@@ -43,6 +43,11 @@ const nextConfig = {
         destination: "/services/japanese-language-preparation",
         permanent: true,
       },
+      {
+        source: "/destinations",
+        destination: "/",
+        permanent: true,
+      },
     ];
   },
 };

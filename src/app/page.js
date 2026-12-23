@@ -28,7 +28,9 @@ export default async function HomePage() {
       <GlobalReachSection />
       
       <TestPreparationPreview />
-      <DestinationPreview />
+      <div id="destinations" className="scroll-mt-24">
+        <DestinationPreview />
+      </div>
       {/* <SuccessStoriesPreview /> */}
       <UniversitiesPreview/>
       <Testimonials/>

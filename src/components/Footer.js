@@ -69,7 +69,7 @@ export default function Footer({ settings }) {
     { name: "Home", href: "/" },
     { name: "About Us", href: "/about" },
     { name: "Services", href: "/services" },
-    { name: "Destinations", href: "/destinations" },
+    { name: "Destinations", href: "/#destinations" },
     { name: "Blog", href: "/blog" },
     { name: "Gallery", href: "/gallery" },
     { name: "Contact", href: "/contact" },
