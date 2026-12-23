@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import Image from "next/image";
+import { usePathname } from "next/navigation";
 import {
   Phone,
   Mail,
@@ -29,6 +30,21 @@ const TikTokIcon = () => (
 );
 
 export default function Footer({ settings }) {
+  const pathname = usePathname();
+
+  // <Link> ignores a click when the URL is already "/#section", so on the
+  // homepage scroll to the section ourselves.
+  const handleHashLinkClick = (event, href) => {
+    if (pathname !== "/" || !href.startsWith("/#")) return;
+
+    const target = document.getElementById(href.slice(2));
+    if (!target) return;
+
+    event.preventDefault();
+    target.scrollIntoView({ behavior: "smooth" });
+    window.history.replaceState(null, "", href);
+  };
+
   const currentYear = new Date().getFullYear();
 
   // ✅ UPDATED: services + icons duplicated ONLY for footer
@@ -122,6 +138,7 @@ export default function Footer({ settings }) {
                   <li key={link.name}>
                     <Link
                       href={link.href}
+                      onClick={(event) => handleHashLinkClick(event, link.href)}
                       className="text-gray-300 hover:text-red-400 text-sm transition"
                     >
                       {link.name}
