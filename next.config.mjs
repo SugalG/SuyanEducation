@@ -36,6 +36,15 @@ const nextConfig = {
       },
     ],
   },
+  async redirects() {
+    return [
+      {
+        source: "/services/jlpt",
+        destination: "/services/japanese-language-preparation",
+        permanent: true,
+      },
+    ];
+  },
 };
 
 export default nextConfig;
